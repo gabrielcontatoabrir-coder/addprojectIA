@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bot Assistente v2.0 - IA Conversacional</title>
+    <link rel="stylesheet" href="static/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- NAVEGAÇÃO -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <i class="fas fa-robot"></i>
+                <span>Bot Assistente</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sobre">Sobre IA</a></li>
+                <li><a href="#chat">Chat</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- SEÇÃO HOME -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Bem-vindo ao Bot Assistente v2.0</h1>
+                <p>Um chatbot inteligente com Inteligência Artificial de última geração</p>
+                <div class="hero-buttons">
+                    <a href="#chat" class="btn btn-primary">
+                        <i class="fas fa-comments"></i> Conversar Agora
+                    </a>
+                    <a href="#sobre" class="btn btn-secondary">
+                        <i class="fas fa-info-circle"></i> Saber Mais
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="robot-illustration">
+                    <i class="fas fa-robot"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO SOBRE IA -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <h2>O que é Inteligência Artificial?</h2>
+            
+            <div class="about-grid">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-brain"></i></div>
+                    <h3>Aprendizado</h3>
+                    <p>O Bot Assistente aprende com base de conhecimento JSON e usa algoritmos TF-IDF para entender melhor suas perguntas.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-comments"></i></div>
+                    <h3>Conversação Natural</h3>
+                    <p>Entende abreviações, corrige ortografia e mantém contexto da conversa para respostas mais naturais.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Confiança Visível</h3>
+                    <p>Cada resposta vem com um indicador de confiança (0-100%) para você saber como o bot se sente sobre a resposta.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-database"></i></div>
+                    <h3>Memória Persistente</h3>
+                    <p>Salva histórico de conversas e conhecimento em arquivos JSON. Nunca perde o que aprendeu!</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-code"></i></div>
+                    <h3>Código Aberto</h3>
+                    <p>Implementação 100% em Python puro. Sem dependências externas, rodando localmente no seu computador.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-cog"></i></div>
+                    <h3>Extensível</h3>
+                    <p>Fácil de estender! Edite o JSON e adicione novas categorias de conhecimento quando quiser.</p>
+                </div>
+            </div>
+
+            <div class="tech-section">
+                <h3>Tecnologias Utilizadas</h3>
+                <div class="tech-stack">
+                    <div class="tech-item"><i class="fas fa-terminal"></i><span>Python 3.x</span></div>
+                    <div class="tech-item"><i class="fas fa-server"></i><span>HTTP Server</span></div>
+                    <div class="tech-item"><i class="fas fa-file-code"></i><span>HTML5/CSS3</span></div>
+                    <div class="tech-item"><i class="fas fa-file-code"></i><span>JavaScript</span></div>
+                    <div class="tech-item"><i class="fas fa-database"></i><span>JSON</span></div>
+                    <div class="tech-item"><i class="fas fa-brain"></i><span>TF-IDF</span></div>
+                </div>
+            </div>
+
+            <div class="features-section">
+                <h3>Features Principais</h3>
+                <div class="features-list">
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>TF-IDF Próprio</h4>
+                            <p>Implementação customizada do algoritmo TF-IDF para análise de relevância</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Expansão de Abreviações</h4>
+                            <p>30+ abreviações do português reconhecidas automaticamente</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Correção Ortográfica</h4>
+                            <p>Usa distância de Levenshtein para corrigir erros simples</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Logging Completo</h4>
+                            <p>Arquivo de erros com timestamps e contexto detalhado</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO CHAT -->
+    <section id="chat" class="chat-section">
+        <div class="container">
+            <h2>Converse com o Bot Assistente</h2>
+            <p class="chat-subtitle">Faça perguntas e veja a magia da IA em ação!</p>
+            
+            <div class="chat-container">
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message bot-message">
+                        <div class="message-content">
+                            <p>Olá! Sou o Bot Assistente v2.0. Como posso ajudar você?</p>
+                            <small class="confidence">(Confiança: 100%)</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="chat-input-area">
+                    <input type="text" id="userInput" placeholder="Digite sua pergunta..." autocomplete="off">
+                    <button id="sendBtn" class="send-btn"><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+
+            <div class="examples">
+                <p>💡 Tente fazer perguntas como:</p>
+                <div class="example-buttons">
+                    <button class="example-btn" onclick="enviarPergunta('Oi, tudo bem?')">Oi, tudo bem?</button>
+                    <button class="example-btn" onclick="enviarPergunta('Qual é seu nome?')">Qual é seu nome?</button>
+                    <button class="example-btn" onclick="enviarPergunta('Como você pode me ajudar?')">Como você pode me ajudar?</button>
+                    <button class="example-btn" onclick="enviarPergunta('Até logo!')">Até logo!</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO CONTATO -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <p>Tem sugestões, dúvidas ou quer dar feedback sobre o Bot Assistente?</p>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Nome:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject">Assunto:</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Mensagem:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-send"></i> Enviar
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Bot Assistente v2.0 | IA Conversacional</p>
+            <p>Desenvolvido com <i class="fas fa-heart"></i> em Python</p>
+        </div>
+    </footer>
+
+    <script src="static/script.js"></script>
+</body>
+</html>

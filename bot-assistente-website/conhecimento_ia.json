@@ -1,0 +1,30 @@
+{
+  "saudações": {
+    "perguntas": ["oi", "olá", "eae", "fala", "bom dia", "boa tarde", "boa noite"],
+    "respostas": ["Olá!", "Olá!", "Eae!", "Fala!", "Bom dia!", "Boa tarde!", "Boa noite!"]
+  },
+  "bem_estar": {
+    "perguntas": ["como você está", "tudo bem", "você está bem"],
+    "respostas": ["Estou bem!", "Tudo certo!", "Estou funcionando perfeitamente!"]
+  },
+  "identidade": {
+    "perguntas": ["qual seu nome", "quem é você", "o que você é"],
+    "respostas": ["Sou uma IA criada em Python!", "Sou um chatbot!", "Sou uma inteligência artificial!"]
+  },
+  "funcao": {
+    "perguntas": ["o que você faz", "pra que você serve"],
+    "respostas": ["Respondo perguntas e aprendo com você!", "Sirvo para ajudar e conversar!"]
+  },
+  "despedidas": {
+    "perguntas": ["tchau", "até mais", "falou", "adeus"],
+    "respostas": ["Até mais!", "Tchau!", "Falou!", "Adeus!"]
+  },
+  "python": {
+    "perguntas": ["o que é python", "pra que serve python"],
+    "respostas": ["Python é uma linguagem de programação muito usada", "Serve para criar sistemas, IA e sites"]
+  },
+  "ajuda": {
+    "perguntas": ["me ajuda", "preciso de ajuda"],
+    "respostas": ["Claro! Como posso ajudar?", "Pode falar, estou aqui!"]
+  }
+}

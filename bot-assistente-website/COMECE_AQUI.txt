@@ -1,0 +1,165 @@
+════════════════════════════════════════════════════════════════
+  BOT ASSISTENTE v2.0 - COMECE AQUI
+════════════════════════════════════════════════════════════════
+
+PASSO 1: EXECUTAR O BOT
+═══════════════════════
+
+No terminal, na pasta "bot-assistente-website", digite:
+
+  python app_standalone.py
+
+Você verá:
+  ✓ Servidor iniciado em http://localhost:5000
+
+PASSO 2: ABRIR NO NAVEGADOR
+════════════════════════════
+
+Vá para:
+
+  http://localhost:5000
+
+Pronto! O bot está rodando.
+
+
+O QUE VOCÊ VÊ
+════════════════════════════
+
+- Navegação no topo (Início, Sobre, Chat, Contato)
+- Seção Hero com informações sobre o bot
+- Seção "Sobre a IA" com 6 cards de features
+- Widget de Chat interativo
+- Seção de Contato
+- Tecnologias utilizadas
+
+
+CONVERSAR COM O BOT
+═══════════════════
+
+1. Clique no campo de texto "Escreva sua mensagem..."
+2. Digite algo como:
+   - "Olá"
+   - "Qual é seu nome?"
+   - "Como você funciona?"
+   - "Me ajuda com Python"
+3. Pressione ENTER ou clique em "Enviar"
+4. Veja a resposta do bot!
+
+Cada resposta mostra um percentual de confiança:
+  ✓ Verde (≥80%): Resposta muito confiante
+  ⚠ Laranja (50-80%): Resposta razoável
+  ✗ Vermelho (<50%): Resposta com dúvida
+
+
+CUSTOMIZAR O BOT
+═════════════════
+
+Para adicionar novas respostas:
+
+1. Abra o arquivo "conhecimento_ia.json" em um editor de texto
+2. Procure por uma categoria existente, por exemplo:
+
+   "saudações": {
+     "perguntas": ["oi", "olá"],
+     "respostas": ["Olá!", "Oi!"]
+   }
+
+3. Adicione novas perguntas e respostas
+
+4. Salve o arquivo
+
+5. Reinicie o servidor (CTRL+C e execute novamente)
+
+Exemplo de nova categoria:
+
+   "futebol": {
+     "perguntas": ["quem ganha o brasileirão", "qual seu time"],
+     "respostas": ["Qual é seu time favorito?", "Gosto de vários!"]
+   }
+
+
+ACESSAR DE OUTRO COMPUTADOR
+════════════════════════════
+
+Se quer acessar de outro PC na rede:
+
+1. Descubra o IP do seu computador:
+   - Windows: ipconfig (procure IPv4 Address)
+   - Linux/Mac: ifconfig
+
+2. Acesse de outro computador:
+   http://SEU_IP:5000
+
+Exemplo: http://192.168.1.100:5000
+
+
+PARAR O SERVIDOR
+═════════════════
+
+Pressione CTRL+C no terminal.
+
+
+USAR FLASK (OPCIONAL)
+═════════════════════
+
+Se quiser versão com Flask (melhor performance):
+
+1. Instale Flask:
+   pip install flask
+
+2. Execute:
+   python app.py
+
+3. Acesse:
+   http://localhost:5000
+
+(Mesma interface, mas mais otimizado)
+
+
+ESTRUTURA DOS ARQUIVOS
+═══════════════════════
+
+app_standalone.py ........... Servidor Python (roda sozinho)
+conhecimento_ia.json ........ Base de conhecimento do bot
+templates/index.html ........ Página web principal
+static/style.css ............ Estilos CSS
+static/script.js ............ JavaScript interatividade
+README.md ................... Documentação completa
+
+
+PROBLEMAS?
+══════════════════════════
+
+❌ "Porta 5000 já está em uso"
+   Solução: Feche outros programas ou use: python app_standalone.py 8000
+           (mude 8000 para qualquer porta disponível)
+
+❌ "Módulo http.server não encontrado"
+   Solução: Atualize Python para versão 3.6 ou superior
+
+❌ "Conexão recusada" ao acessar localhost:5000
+   Solução: Certifique-se que o servidor está rodando
+
+
+DICAS E TRUQUES
+═════════════════════════════
+
+1. A base de conhecimento (JSON) é muito fácil de expandir
+2. O bot entende abreviaturas (vc = você, tb = também)
+3. Tenta corrigir erros de digitação automaticamente
+4. Usar até 50 categorias funciona muito bem
+5. Cada resposta tem um índice de confiança visível
+
+
+PRÓXIMOS PASSOS
+════════════════════════════
+
+1. Customize o conhecimento_ia.json com seus tópicos
+2. Explore o código em app_standalone.py (está bem comentado)
+3. Se quiser, hospede em servidor na nuvem (Heroku, PythonAnywhere, etc)
+4. Adicione banco de dados (SQLite, PostgreSQL) para histórico
+
+
+════════════════════════════════════════════════════════════════
+Divirta-se com seu bot! 🤖
+════════════════════════════════════════════════════════════════
